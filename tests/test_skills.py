@@ -2,7 +2,7 @@ import pathlib, sys, unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "skills"
 sys.path[:0] = [str(ROOT / "honest-cv/scripts"), str(ROOT / "job-board-scout/scripts")]
-import check_cv, scout
+import check_cv, dorks, scout
 
 GOOD = "Sam Lee\nsam@example.com | +44 7000 000000\nSummary\nTester.\nSkills\nLinux\nExperience\nLab work\nEducation\nBSc\n"
 
@@ -29,6 +29,13 @@ class Scout(unittest.TestCase):
 
     def test_rejects_unsafe_board_name(self):
         self.assertIsNone(scout.fetch(("lever", "../x"))[1])
+
+
+class Dorks(unittest.TestCase):
+    def test_links_are_escaped_and_encoded(self):
+        out = dorks.page(['<b>"x"'], ["London"])
+        self.assertNotIn("<b>", out)
+        self.assertEqual(out.count("<li>"), 1)
 
 
 if __name__ == "__main__":

@@ -20,3 +20,11 @@ python3 scripts/scout.py --greenhouse cloudflare elastic --lever palantir --ashb
 2. Quote what it says about right to work and sponsorship. If it says nothing, say that.
 3. Check the advert is still open on the day you report it.
 4. Do not submit anything unless the person asks, and never answer a form question they have not confirmed.
+
+## Wider search
+
+To reach employers not on your list, make a page of search links and let the person open them:
+
+```bash
+python3 scripts/dorks.py --role "junior penetration tester" "soc analyst" --place London Remote > searches.html
+```
