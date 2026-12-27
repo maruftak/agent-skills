@@ -1,12 +1,20 @@
 {
   "name": "maruf-agent-skills",
   "owner": { "name": "Md Al Maruf Mia" },
+  "description": "Small, tested skills for AI coding agents: a multi-AI game studio, honest CVs and job search",
   "plugins": [
     {
       "name": "career-skills",
       "source": "./",
       "description": "Honest CV writing and public job board search",
       "skills": ["./skills/honest-cv", "./skills/job-board-scout"]
+    },
+    {
+      "name": "game-studio",
+      "source": "./plugins/game-studio",
+      "description": "A team of AI agents that plans, writes, builds and tests professional games of any genre. Uses Claude, Codex, Gemini and local models together.",
+      "category": "development",
+      "tags": ["game-development", "game-design", "ai-agents", "multi-agent", "codex", "gemini"]
     }
   ]
 }

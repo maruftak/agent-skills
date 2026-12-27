@@ -1,0 +1,80 @@
+{
+  "checked": "2026-12-27",
+  "note": "Default order per job. Your own recorded results always beat this list. Boards change weekly, so look again after 60 days.",
+  "sources": {
+    "design-arena-games": "Design Arena game dev board, read 20 Dec 2026: GPT-6.3 Astra 1645, Claude Fable 5.2 1499. https://wpnews.pro/news/design-arena-game-dev-leaderboard-december-20-2026-gpt-6-3-astra-leads-at-1645",
+    "design-arena-models": "Design Arena model pages, late Dec 2026: Claude Opus 5.6 (max) placed 2nd for game dev and 2nd for 3D design, Claude Sonnet 5.6 3rd for 3D design. https://www.designarena.ai/models",
+    "modelgrep-gemini": "Design Arena game dev by maker, late Dec 2026: best Gemini is Gemini 4 Neon at 1378. https://modelgrep.com/best/game-dev/google",
+    "arena-webdev": "Arena WebDev board, 23 Dec 2026: GPT-6.3 Astra (Max) first at 1938. https://essentras.com/llm-leaderboard/creative-writing",
+    "arena-writing": "Arena creative writing, 24 Dec 2026: GPT-6.3 Astra (Max) first, Gemini 4 Carbon second. https://arena.ai/leaderboard/chat/text/creative-writing",
+    "mazur-stories": "Short story benchmark, Dec 2026: Claude Opus 5.6 first, GPT-6.3 Astra second. https://github.com/lechmazur/writing",
+    "astra-review": "Terminal-Bench 4.1: Claude Opus 5.6 73.2%, GPT-6.3 Astra 66.2%. Same review reports Astra ignores warnings more often than the version before it and resists repeated prompt injection less well. https://dev.to/milindpanwar/gpt-63-astra-in-codex-what-changes-for-app-developers-4n0k",
+    "judgement": "No public test measures this job. The order is a judgement, so a small bake-off is worth it."
+  },
+  "models": {
+    "claude": "opus",
+    "codex": "gpt-6.3-astra",
+    "gemini": "",
+    "antigravity": "",
+    "grok": "",
+    "opencode": "",
+    "ollama": ""
+  },
+  "host_models": ["opus", "sonnet", "haiku"],
+  "roles": {
+    "lead": {
+      "order": ["claude", "codex", "gemini", "antigravity"],
+      "why": "Long jobs with many tools and files. Whichever AI loaded this skill stays the lead.",
+      "source": ["astra-review"]
+    },
+    "story-writer": {
+      "seats": 3,
+      "order": ["claude", "codex", "gemini", "antigravity", "grok", "opencode", "ollama"],
+      "why": "The boards disagree on who writes best, so use as many different AIs as you have.",
+      "source": ["mazur-stories", "arena-writing"]
+    },
+    "story-critic": {
+      "order": ["gemini", "antigravity", "codex", "claude", "grok"],
+      "why": "Should not share an AI with the winning writer.",
+      "source": ["judgement"]
+    },
+    "systems-designer": {
+      "order": ["claude", "codex", "gemini", "antigravity"],
+      "why": "Rules, numbers and trade-offs over a long document.",
+      "source": ["judgement"]
+    },
+    "gameplay-engineer": {
+      "order": ["codex", "claude", "gemini", "antigravity", "opencode", "grok"],
+      "why": "People rated its small games highest in blind votes.",
+      "source": ["design-arena-games", "design-arena-models", "modelgrep-gemini"]
+    },
+    "graphics-engineer": {
+      "order": ["claude", "codex", "gemini", "antigravity"],
+      "why": "Near the top for 3D scenes, and it splits the build across two AIs.",
+      "source": ["design-arena-models"]
+    },
+    "ui-designer": {
+      "order": ["codex", "claude", "gemini", "antigravity"],
+      "why": "First on the web design board.",
+      "source": ["arena-webdev"]
+    },
+    "asset-artist": {
+      "order": ["claude", "codex", "gemini", "antigravity"],
+      "needs": ["image", "3d"],
+      "why": "The picture or 3D tool matters more than the AI. Give it to whoever holds the tool.",
+      "source": ["judgement"]
+    },
+    "sound-designer": {
+      "order": ["claude", "codex", "gemini", "antigravity"],
+      "needs": ["audio"],
+      "why": "The audio tool matters more than the AI. With no tool, make the sound in code.",
+      "source": ["judgement"]
+    },
+    "playtester": {
+      "order": ["claude", "codex", "gemini", "antigravity"],
+      "not_same_as": "gameplay-engineer",
+      "why": "Must not be the AI that built the game. Builders forgive their own bugs.",
+      "source": ["astra-review"]
+    }
+  }
+}

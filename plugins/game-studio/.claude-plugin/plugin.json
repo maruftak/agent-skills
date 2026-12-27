@@ -1,0 +1,22 @@
+{
+  "name": "game-studio",
+  "displayName": "Game Studio",
+  "version": "1.0.0",
+  "description": "A team of AI agents that plans, writes, builds and tests professional games of any genre. Uses Claude, Codex, Gemini and local models together.",
+  "author": { "name": "Md Al Maruf Mia", "url": "https://github.com/maruftak" },
+  "homepage": "https://github.com/maruftak/agent-skills/tree/main/plugins/game-studio",
+  "repository": "https://github.com/maruftak/agent-skills",
+  "license": "MIT",
+  "keywords": ["game-development", "game-design", "ai-agents", "multi-agent", "claude-code", "codex", "gemini", "storytelling", "threejs", "godot"],
+  "agents": [
+    "./skills/game-studio/roles/story-writer.md",
+    "./skills/game-studio/roles/story-critic.md",
+    "./skills/game-studio/roles/systems-designer.md",
+    "./skills/game-studio/roles/gameplay-engineer.md",
+    "./skills/game-studio/roles/graphics-engineer.md",
+    "./skills/game-studio/roles/ui-designer.md",
+    "./skills/game-studio/roles/asset-artist.md",
+    "./skills/game-studio/roles/sound-designer.md",
+    "./skills/game-studio/roles/playtester.md"
+  ]
+}
