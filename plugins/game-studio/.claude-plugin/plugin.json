@@ -1,7 +1,7 @@
 {
   "name": "game-studio",
   "displayName": "Game Studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A team of AI agents that plans, writes, builds and tests professional games of any genre. Uses Claude, Codex, Gemini and local models together.",
   "author": { "name": "Md Al Maruf Mia", "url": "https://github.com/maruftak" },
   "homepage": "https://github.com/maruftak/agent-skills/tree/main/plugins/game-studio",

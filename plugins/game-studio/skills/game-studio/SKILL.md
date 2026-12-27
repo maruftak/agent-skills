@@ -85,7 +85,9 @@ The command writes the job file and prints how to run it on the AI that was chos
 | ui-designer | screen display, menus, touch, story text |
 | sound-designer | all sound and music |
 
-You put the parts together. Read every hand-off. Look at the frames before you accept them.
+Do not wait for the art to test the game. Put simple stand-ins behind the same contract, boxes for people and a flat road for the world, and play the whole season with them. When the real parts arrive they drop in.
+
+You put the parts together. Read every hand-off. Look at the frames before you accept them. Answer each builder with a real frame from the running game and at most five fixes, biggest first.
 
 ## 8. Close the gap
 

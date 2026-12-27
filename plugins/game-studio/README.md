@@ -10,6 +10,17 @@ You say "make me a game". The lead AI looks for the other AIs on your computer, 
 
 The left picture is a real frame from code. The right one is AI-made concept art. The skill lists [all 50 differences](skills/game-studio/references/picture-gap.md) and turns each one into a rule for any genre.
 
+## What came out
+
+The first game made with this skill, *False Bend*, running in a browser. This is a real frame:
+
+![A real frame of the finished game: a blue motorbike leaning through a wet left-hand bend at dusk, leaving a glowing amber line](../../docs/game-studio/false-bend-frame.jpg)
+
+- **Story room:** three models pitched, two critics scored without names. The winner: *you lay the glowing line everyone races on tomorrow, so when you flinch at a bend, the whole field flinches there too.*
+- **Built by** a lead and three builders at the same time: world, bike, sound. Eight events, four endings.
+- **What testing found:** a scripted perfect rider finished everything. The outside tester used a tired, clumsy one, who fell 12 times a lap. After the fix it was 9 falls in the whole season.
+- **Honest note:** only Claude was connected that day, so all seats were Claude models. It has not been measured on a real phone yet.
+
 ## Install
 
 Claude Code:
