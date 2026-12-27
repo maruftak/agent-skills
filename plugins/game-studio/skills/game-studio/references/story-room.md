@@ -7,7 +7,7 @@ A group of AI agents argues about the story before anyone builds. Different mode
 | Seat | How many | Rule |
 |---|---|---|
 | Writers | 3 to 4 | Each on a different AI if you have them. If you only have one AI, use its different models |
-| Critic | 1 | Did not write a pitch. Best on a different AI from the winning writer |
+| Critic | 2 if you can | Did not write a pitch. Best on a different AI from the winning writer. Two critics often disagree on first place, and the reason is worth more than the score |
 | Lead | 1 | You. You decide, and you write down what you turned down |
 
 `python3 scripts/crew.py assign` fills these seats from what is connected.
@@ -52,6 +52,7 @@ Give every seat the same one-page brief: player, platform, session length, genre
 
 - Stop after round 4. More rounds make stories smoother and duller.
 - If two pitches come back nearly the same, that idea is the obvious one. Mark it as obvious and ask for a third that cannot use it.
+- If the best scene needs the player to do something first, such as make a mistake, build a moment that makes everyone do it. Otherwise many players will never see your best scene.
 - Put the emotion in the mechanic. If the hero is losing trust, the controls, the camera, the rival or the clock should show it.
 - Write lines people would say out loud. Keep each line on screen under 90 characters.
 - No real people, brands, teams or songs. No borrowed characters.

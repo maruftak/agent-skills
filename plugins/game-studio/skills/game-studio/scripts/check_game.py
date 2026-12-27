@@ -116,11 +116,11 @@ def main():
                 page.goto(url, wait_until="load", timeout=60000)
                 page.wait_for_timeout(1500)
                 for sel in a.click:
-                    page.click(sel, timeout=8000)
+                    page.click(sel, timeout=90000)  # slow without a graphics card
                     page.wait_for_timeout(400)
-                one = page.screenshot(timeout=60000)
+                one = page.screenshot(timeout=120000)
                 times = sorted(page.evaluate(FRAMES, a.seconds * 1000)) or [0]
-                two = page.screenshot(path=str(shots / f"{name}.png"), timeout=60000)
+                two = page.screenshot(path=str(shots / f"{name}.png"), timeout=120000)
                 info = page.evaluate(PAGE)
             except Error as e:
                 report[name] = {"fails": [f"could not play: {str(e).splitlines()[0]}"], "warnings": []}
